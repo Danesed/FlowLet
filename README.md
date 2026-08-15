@@ -250,25 +250,16 @@ Run each component from its own folder following its README.
 If you use FlowLet, please cite the paper:
 
 ```bibtex
-ARXIV
-@misc{danese2026flowletconditional3dbrain,
-      title={FlowLet: Conditional 3D Brain MRI Synthesis using Wavelet Flow Matching},
-      author={Danilo Danese and Angela Lombardi and Matteo Attimonelli and Giuseppe Fasano and Tommaso Di Noia},
-      year={2026},
-      eprint={2601.05212},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2601.05212},
-}
-
-OFFICIAL - DOI TO_BE_ASSIGNED
-@article{danese2026flowlet,
-  title   = {FlowLet: Conditional 3D Brain MRI Synthesis using Wavelet Flow Matching},
+@article{DANESE2026104161,
+  title   = {FlowLet: Conditional 3D brain MRI synthesis using wavelet flow matching},
   author  = {Danese, Danilo and Lombardi, Angela and Attimonelli, Matteo and Fasano, Giuseppe and Di Noia, Tommaso},
   journal = {Medical Image Analysis},
+  pages   = {104161},
   year    = {2026},
-  publisher = {Elsevier},
-  DOI    = {TO_BE_ASSIGNED}
+  issn    = {1361-8415},
+  doi     = {10.1016/j.media.2026.104161},
+  url     = {https://www.sciencedirect.com/science/article/pii/S1361841526002306},
+  publisher = {Elsevier}
 }
 ```
 
